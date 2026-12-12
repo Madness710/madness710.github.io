@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.madness710.murshid",
+        "sha256_cert_fingerprints": ["A8:72:3A:8E:BC:D2:CD:52:A7:2B:4A:C3:CE:C8:20:ED:F6:C3:85:FC:A4:81:43:8E:AC:75:2C:CB:BD:C8:2F:BA"]
+      }
+    }]
